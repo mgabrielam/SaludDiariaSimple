@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Registro diario de salud"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <EditText
+            android:id="@+id/etNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre"
+            android:inputType="textPersonName" />
+
+        <EditText
+            android:id="@+id/etAnimo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ánimo (1 a 5)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etEstres"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Estrés (1 a 5)"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etHorasSueno"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Horas de sueño"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/etObservacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Observación"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top" />
+
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Guardar en Firebase" />
+
+    </LinearLayout>
+</ScrollView>
